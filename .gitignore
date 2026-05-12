@@ -1,0 +1,17 @@
+.streamlit/secrets.toml
+credenciales.json
+*.key
+*.pem
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
